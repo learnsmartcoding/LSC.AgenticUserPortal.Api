@@ -1,0 +1,6 @@
+@LSC.AgenticUserPortal.Api_HostAddress = http://localhost:5141
+
+GET {{LSC.AgenticUserPortal.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
